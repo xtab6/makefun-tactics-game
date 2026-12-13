@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Tactics — a turn-based tactics game</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="title">⚔️ EMBERFALL TACTICS</div>
+    <div class="objective" id="objective"></div>
+    <div class="score" id="score"></div>
+  </header>
+  <div id="turnbar">
+    <span id="round">Round 1</span>
+    <span id="phase">—</span>
+    <span id="order"></span>
+  </div>
+  <div id="main">
+    <div id="board-wrap">
+      <canvas id="board"></canvas>
+      <div id="preview"></div>
+      <div class="hint">Click a hero to move · Click a red-ringed enemy to attack · Space: end turn · Esc: deselect · Tab: next hero</div>
+    </div>
+    <aside id="side">
+      <div id="unit-card"></div>
+      <div id="actions">
+        <button id="end-turn">End Turn ⏎</button>
+        <button id="restart">Restart</button>
+      </div>
+      <h2>Combat Log</h2>
+      <div id="log"></div>
+      <div class="foot">Emberfall Tactics — an original game. No network, no account, just the ridge.</div>
+    </aside>
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

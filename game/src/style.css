@@ -1,0 +1,47 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #0f150c; color: #e7e5d8; font-family: Georgia, 'Times New Roman', serif; }
+#app { width: 1280px; margin: 0 auto; padding: 10px 14px; }
+header { display: flex; align-items: baseline; gap: 18px; padding: 6px 2px 8px; border-bottom: 2px solid #4d7c0f; }
+.title { font-size: 26px; font-weight: bold; letter-spacing: 2px; color: #fbbf24; text-shadow: 0 2px 0 #451a03; }
+.objective { font-size: 13px; font-style: italic; color: #d9f99d; }
+.score { margin-left: auto; font-size: 13px; color: #a3e635; font-family: ui-monospace, monospace; }
+#turnbar { display: flex; align-items: center; gap: 14px; padding: 8px 2px; font-size: 14px; }
+#round { font-weight: bold; color: #fde047; }
+#phase { color: #fef3c7; font-style: italic; }
+#order { display: flex; gap: 6px; flex-wrap: wrap; }
+.chip { display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 12px; background: #1f2937; border: 1px solid #4b5563; font-size: 12px; font-family: ui-monospace, monospace; }
+.chip i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+.chip.hero { border-color: #3b82f6; }
+.chip.fiend { border-color: #ef4444; }
+.chip.active { outline: 2px solid #fde047; background: #374151; }
+.chip.dead { opacity: 0.35; text-decoration: line-through; }
+#main { display: flex; gap: 14px; }
+#board-wrap { flex: 0 0 auto; }
+#board { display: block; background: #1a2410; border: 3px solid #4d7c0f; border-radius: 6px; width: 800px; height: 600px; cursor: pointer; }
+#preview { display: none; margin-top: 6px; padding: 6px 10px; background: #451a03; border: 1px solid #f97316; border-radius: 4px; color: #fed7aa; font-size: 13px; font-family: ui-monospace, monospace; }
+.hint { margin-top: 6px; font-size: 12px; color: #9ca3af; font-style: italic; }
+#side { flex: 1; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+#unit-card { background: #1c1917; border: 1px solid #57534e; border-radius: 6px; padding: 12px; min-height: 150px; }
+.card-name { font-size: 19px; font-weight: bold; padding-left: 10px; margin-bottom: 8px; }
+.card-name span { font-size: 13px; color: #a8a29e; font-weight: normal; }
+.hpbar { position: relative; height: 18px; background: #292524; border-radius: 4px; overflow: hidden; margin-bottom: 8px; }
+.hpbar i { display: block; height: 100%; }
+.hpbar em { position: absolute; inset: 0; text-align: center; font-style: normal; font-size: 12px; line-height: 18px; font-family: ui-monospace, monospace; }
+.stats { font-size: 13px; color: #d6d3d1; line-height: 1.5; margin-bottom: 8px; }
+#ability-btn { width: 100%; padding: 8px; background: #7c3aed; color: #fff; border: none; border-radius: 4px; font-size: 13px; cursor: pointer; margin-bottom: 6px; }
+#ability-btn:disabled { background: #44403c; color: #a8a29e; cursor: default; }
+#ability-btn:not(:disabled):hover { background: #8b5cf6; }
+.flags { font-size: 12px; color: #a3e635; font-family: ui-monospace, monospace; }
+#actions { display: flex; gap: 8px; }
+#actions button { flex: 1; padding: 10px; font-size: 15px; font-weight: bold; border-radius: 4px; border: none; cursor: pointer; }
+#end-turn { background: #65a30d; color: #fff; }
+#end-turn:disabled { background: #44403c; color: #a8a29e; cursor: default; }
+#end-turn:not(:disabled):hover { background: #84cc16; }
+#restart { background: #374151; color: #e5e7eb; }
+#side h2 { font-size: 14px; letter-spacing: 1px; color: #fbbf24; border-bottom: 1px solid #57534e; padding-bottom: 4px; }
+#log { flex: 1; overflow-y: auto; font-size: 12.5px; line-height: 1.55; font-family: ui-monospace, monospace; min-height: 180px; max-height: 300px; }
+.logline { padding: 2px 0; border-bottom: 1px solid #292524; }
+.logline.good { color: #86efac; }
+.logline.bad { color: #fca5a5; }
+.logline.info { color: #d6d3d1; }
+.foot { font-size: 11px; color: #78716c; font-style: italic; }
